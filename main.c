@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main{
+int main(){
   printf("Happy new year Anjali mam");
   return 0;
 }
